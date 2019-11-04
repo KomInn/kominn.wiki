@@ -6,3 +6,6 @@ KomInn er en løsning for å medle inn, behandle og presentere innovasjonsideer.
 * [Starte en ny kampanje](Starte-en-ny-kampanje)
 * [Melde inn et forslag](Melde-inn-et-forslag)
 * [Behandle innsendte forslag](Behandle-innsendte-forslag)
+
+
+![Forsiden](forside-liten.png)
